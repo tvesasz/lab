@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaBio Lab — Frontier Biology Research</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ======= NAVIGATION ======= -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html">
+        <div class="logo-mark">NB</div>
+        <span>NovaBio Lab</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="mailto:contact@novabiоlab.org" class="nav-cta">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ======= HERO ======= -->
+  <header class="hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="hero-content">
+      <!-- LOGO PLACEHOLDER — replace src with your actual logo file -->
+      <div class="lab-logo-placeholder">
+        <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="40" cy="40" r="36" stroke="currentColor" stroke-width="2" fill="none" opacity="0.3"/>
+          <circle cx="40" cy="40" r="22" stroke="currentColor" stroke-width="2" fill="none" opacity="0.5"/>
+          <circle cx="40" cy="40" r="8" fill="currentColor" opacity="0.9"/>
+          <line x1="4" y1="40" x2="76" y2="40" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+          <line x1="40" y1="4" x2="40" y2="76" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+        </svg>
+        <p class="logo-hint">← Replace with your lab logo (logo.png)</p>
+      </div>
+      <div class="hero-tag">Molecular &amp; Cellular Biology</div>
+      <h1 class="hero-title">Discovering<br/><em>life's deepest</em><br/>mechanisms</h1>
+      <p class="hero-desc">NovaBio Lab investigates the molecular underpinnings of cellular regulation, with a focus on gene expression dynamics, protein folding, and their roles in human disease. We are committed to open science and translational research.</p>
+      <div class="hero-actions">
+        <a href="publications.html" class="btn btn-primary">View Publications</a>
+        <a href="team.html" class="btn btn-ghost">Meet the Team</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="dna-graphic">
+        <div class="strand strand-a"></div>
+        <div class="strand strand-b"></div>
+        <div class="rungs">
+          <div class="rung"></div><div class="rung"></div><div class="rung"></div>
+          <div class="rung"></div><div class="rung"></div><div class="rung"></div>
+          <div class="rung"></div><div class="rung"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======= STATS ======= -->
+  <section class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat"><span class="stat-num">12</span><span class="stat-label">Team Members</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">47</span><span class="stat-label">Publications</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">8</span><span class="stat-label">Active Projects</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">2014</span><span class="stat-label">Founded</span></div>
+    </div>
+  </section>
+
+  <!-- ======= RESEARCH AREAS ======= -->
+  <section class="section research-areas">
+    <div class="container">
+      <div class="section-label">What We Study</div>
+      <h2 class="section-title">Research Focus Areas</h2>
+      <div class="areas-grid">
+        <div class="area-card">
+          <div class="area-icon">🧬</div>
+          <h3>Gene Regulation</h3>
+          <p>Deciphering transcription factor networks and epigenetic modifications that govern gene expression in health and disease.</p>
+        </div>
+        <div class="area-card">
+          <div class="area-icon">🔬</div>
+          <h3>Protein Dynamics</h3>
+          <p>Investigating protein folding pathways, misfolding diseases, and chaperone-mediated quality control mechanisms.</p>
+        </div>
+        <div class="area-card">
+          <div class="area-icon">🦠</div>
+          <h3>Cell Signaling</h3>
+          <p>Mapping intracellular signal transduction cascades and their cross-talk in proliferating versus quiescent cells.</p>
+        </div>
+        <div class="area-card">
+          <div class="area-icon">💊</div>
+          <h3>Translational Research</h3>
+          <p>Bridging fundamental discoveries to therapeutic strategies, with a focus on oncology and neurodegeneration.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= NEWS/HIGHLIGHTS ======= -->
+  <section class="section news-section">
+    <div class="container">
+      <div class="section-label">Lab News</div>
+      <h2 class="section-title">Recent Highlights</h2>
+      <div class="news-list">
+        <!-- Edit these items to add your own news -->
+        <article class="news-item">
+          <span class="news-date">May 2025</span>
+          <div class="news-body">
+            <h4>New paper published in <em>Nature Cell Biology</em></h4>
+            <p>Our team's work on HDAC-mediated silencing of stress-response genes has been accepted for publication.</p>
+            <a href="publications.html" class="news-link">Read more →</a>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">March 2025</span>
+          <div class="news-body">
+            <h4>Dr. Priya Sharma joins as Postdoctoral Fellow</h4>
+            <p>We welcome Dr. Sharma to the lab — she brings expertise in cryo-EM structural biology from her PhD at TIFR.</p>
+            <a href="team.html" class="news-link">Meet the team →</a>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">January 2025</span>
+          <div class="news-body">
+            <h4>Grant awarded for protein misfolding research</h4>
+            <p>NovaBio Lab has been awarded a 3-year DST-SERB grant to investigate aggregation pathways in neurodegenerative disorders.</p>
+            <a href="#" class="news-link">Details →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <div class="logo-mark">NB</div>
+          <span>NovaBio Lab</span>
+        </div>
+        <p>Department of Biological Sciences<br/>University Name, City 110001<br/>India</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="team.html">Team</a>
+        <a href="publications.html">Publications</a>
+        <a href="mailto:contact@nobiolab.org">Contact</a>
+      </div>
+      <div class="footer-copy">
+        <p>© 2025 NovaBio Lab. All rights reserved.</p>
+        <p>Hosted on <a href="https://pages.github.com" target="_blank">GitHub Pages</a> · Free &amp; Open</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
